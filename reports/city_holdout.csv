@@ -1,0 +1,3 @@
+setting,MAE,RMSE,MAPE,MedAPE
+cities never seen in training,37.5088,56.4025,0.0158,0.0132
+trained with those cities,35.2213,54.0379,0.0148,0.0122

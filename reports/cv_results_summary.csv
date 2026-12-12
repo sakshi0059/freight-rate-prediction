@@ -1,0 +1,21 @@
+model,subset,MAE,RMSE,MAPE,MedAPE
+1 naive median $/mile,all rows,155.8479,644.4356,0.0667,0.0406
+1 naive median $/mile,clean labels,102.5636,139.4186,0.0438,0.04
+2 ridge (all features),all rows,120.3773,629.9309,0.0521,0.0252
+2 ridge (all features),clean labels,66.7323,95.5487,0.0284,0.0248
+"3 GBM, market features inside trees",all rows,146.8279,640.2842,0.0632,0.0287
+"3 GBM, market features inside trees",clean labels,93.6605,141.712,0.0404,0.028
+"4 GBM, no market/time features",all rows,113.3568,632.2182,0.0487,0.0165
+"4 GBM, no market/time features",clean labels,59.6909,97.0785,0.0255,0.0161
+5 linear(market)+GBM,all rows,112.3735,631.3223,0.0488,0.0195
+5 linear(market)+GBM,clean labels,58.6798,88.8824,0.0257,0.0192
+"6 FINAL linear(market,time)+GBM",all rows,103.5549,628.5382,0.0449,0.0149
+"6 FINAL linear(market,time)+GBM",clean labels,49.7789,79.9622,0.0215,0.0147
+"6a final, raw labels (no outlier removal)",all rows,104.465,628.8223,0.0453,0.015
+"6a final, raw labels (no outlier removal)",clean labels,50.6922,81.9084,0.0219,0.0148
+6b final minus quote_signal,all rows,117.8483,629.4546,0.0511,0.0252
+6b final minus quote_signal,clean labels,64.1791,89.6727,0.0273,0.0249
+6c final minus coordinates,all rows,108.5187,629.7213,0.0478,0.0165
+6c final minus coordinates,clean labels,54.7772,86.0856,0.0244,0.0161
+6d final minus weight,all rows,113.0547,630.5703,0.0488,0.0176
+6d final minus weight,clean labels,59.3957,96.1956,0.0254,0.0172
